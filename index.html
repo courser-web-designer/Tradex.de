@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="eagle-background">
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo">Meine Website</div>
+                <!-- Modernes technisches Adlerauge unter dem Logo -->
+                <div class="logo-eagle-eye">
+                    <svg class="eagle-eye-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Technische Ringe -->
+                        <circle class="outer-ring" cx="100" cy="60" r="55" fill="none" stroke="url(#techGradient)" stroke-width="1.5"/>
+                        <circle class="middle-ring" cx="100" cy="60" r="45" fill="none" stroke="url(#techGradient)" stroke-width="1" opacity="0.7"/>
+                        <circle class="inner-ring" cx="100" cy="60" r="35" fill="none" stroke="url(#techGradient)" stroke-width="1" opacity="0.5"/>
+                        
+                        <!-- Technische Gitter-Linien -->
+                        <line class="grid-line" x1="100" y1="5" x2="100" y2="25" stroke="url(#techGradient)" stroke-width="0.8" opacity="0.4"/>
+                        <line class="grid-line" x1="100" y1="95" x2="100" y2="115" stroke="url(#techGradient)" stroke-width="0.8" opacity="0.4"/>
+                        <line class="grid-line" x1="45" y1="60" x2="65" y2="60" stroke="url(#techGradient)" stroke-width="0.8" opacity="0.4"/>
+                        <line class="grid-line" x1="135" y1="60" x2="155" y2="60" stroke="url(#techGradient)" stroke-width="0.8" opacity="0.4"/>
+                        
+                        <!-- Adlerauge Form -->
+                        <ellipse class="eye-shape" cx="100" cy="60" rx="50" ry="30" fill="url(#eyeGradient)" opacity="0.9"/>
+                        <ellipse class="eye-iris" cx="100" cy="60" rx="35" ry="25" fill="url(#irisGradient)"/>
+                        
+                        <!-- Pupille -->
+                        <circle class="pupil" cx="100" cy="60" r="20" fill="#1a1a2e"/>
+                        <circle class="pupil-core" cx="100" cy="60" r="12" fill="#0f0f1e"/>
+                        
+                        <!-- Glanzpunkt -->
+                        <ellipse class="glint" cx="110" cy="50" rx="8" ry="6" fill="rgba(255, 255, 255, 0.9)"/>
+                        <ellipse class="glint-small" cx="112" cy="48" rx="3" ry="2" fill="rgba(255, 255, 255, 1)"/>
+                        
+                        <!-- Technische Scan-Linien -->
+                        <line class="scan-line scan-line-1" x1="50" y1="60" x2="150" y2="60" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                        <line class="scan-line scan-line-2" x1="100" y1="30" x2="100" y2="90" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                        
+                        <!-- Kleine Tech-Elemente -->
+                        <circle class="tech-dot" cx="70" cy="40" r="2" fill="#00ffff"/>
+                        <circle class="tech-dot" cx="130" cy="40" r="2" fill="#00ffff"/>
+                        <circle class="tech-dot" cx="70" cy="80" r="2" fill="#00ffff"/>
+                        <circle class="tech-dot" cx="130" cy="80" r="2" fill="#00ffff"/>
+                        
+                        <!-- Gradient Definitionen -->
+                        <defs>
+                            <linearGradient id="techGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#00ffff;stop-opacity:1" />
+                            </linearGradient>
+                            <radialGradient id="eyeGradient" cx="50%" cy="50%">
+                                <stop offset="0%" style="stop-color:#ffd700;stop-opacity:0.8" />
+                                <stop offset="100%" style="stop-color:#ff8c00;stop-opacity:0.9" />
+                            </radialGradient>
+                            <radialGradient id="irisGradient" cx="50%" cy="50%">
+                                <stop offset="0%" style="stop-color:#4169e1;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#1e3a8a;stop-opacity:1" />
+                            </radialGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Start</a></li>
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#services">Leistungen</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menü öffnen">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="hero-title">Willkommen auf meiner Website</h1>
+            <p class="hero-subtitle">Eine moderne und responsive Website</p>
+            <button class="cta-button">Mehr erfahren</button>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Über mich</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hier ist ein Platz für Ihre persönliche Vorstellung. Erzählen Sie etwas über sich, Ihre Interessen oder Ihre Arbeit.</p>
+                    <p>Diese Website wurde mit modernen Web-Technologien erstellt und ist vollständig responsive für alle Geräte optimiert.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Leistungen</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Design</h3>
+                    <p>Moderne und ansprechende Designs für Ihre Projekte.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Entwicklung</h3>
+                    <p>Professionelle Webentwicklung mit den neuesten Technologien.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Optimiert für alle Geräte - Desktop, Tablet und Smartphone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact impressum">
+        <div class="container">
+            <h2 class="section-title">Impressum</h2>
+            <div class="impressum-content">
+                <div class="impressum-item">
+                    <strong>E-Mail:</strong>
+                    <span>info@meine-website.de</span>
+                </div>
+                <div class="impressum-item">
+                    <strong>Telefonnummer:</strong>
+                    <span>+49 (0) 123 456789</span>
+                </div>
+                <div class="impressum-item">
+                    <strong>Leiter:</strong>
+                    <span>Max Mustermann</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Meine Website. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
